@@ -35,9 +35,7 @@ jobs:
 
     - name: Setup .NET Core SDK
       uses: actions/setup-dotnet@v6
-      with:
-        dotnet-version: "8.0.x"
-        
+              
     - name: dotnet tool restore
       run: dotnet tool restore
 
