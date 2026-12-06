@@ -116,7 +116,7 @@ public class AltCaseTextFormatterTests
     public void Format_WithNull_ReturnsNull()
     {
         // Act
-        var result = _formatter.Format(null);
+        var result = _formatter.Format(null!);
 
         // Assert
         result.ShouldBeNull();
